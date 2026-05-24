@@ -35,7 +35,9 @@ h4,
 h5,
 h6 {
   color: #{$color-darkturquoise};
-  animation: subtleShadow 1.6s infinite;
+  text-shadow: 4.0px 0 1px rgba(0,
+30, 255, 0.5), -4.0px 0 1px rgba (255, 0, 80, 0.3), 0 0 3px;
+  /*animation: subtleShadow 1.6s infinite;*/
 }
 
 .header h1 {
@@ -47,12 +49,16 @@ h6 {
   // color: var(--color-dodgerblue) !important;
   //color: var(--color-metadata);
   color: #{$color-darkturquoise};
-  animation: subtleShadow 1.6s infinite;
+  text-shadow: 4.0px 0 1px rgba(0,
+30, 255, 0.5), -4.0px 0 1px rgba (255, 0, 80, 0.3), 0 0 3px;
+  /*animation: subtleShadow 1.6s infinite;*/
 }
 
 a {
   color: #{$color-darkturquoise};
-  animation: glitchShadow 1.6s infinite;
+  text-shadow: 4.0px 01px-rgba(0,
+30, 255, 0.5), -4.0px 0 1px rgba (255, 0, 80, 0.3), 0 0 3px;
+  /*animation: glitchShadow 1.6s infinite;*/
 }
 
 a:hover {
